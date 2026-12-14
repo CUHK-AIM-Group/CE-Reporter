@@ -14,13 +14,13 @@ def parse_args():
     
     # Data settings
     parser.add_argument('--seq_len', default=5*60*4, type=int, help='Sequence length')
-    parser.add_argument('--batch_size', default=1, type=int)
+    parser.add_argument('--batch_size', default=16, type=int)
     
     # Training hyperparameters
     parser.add_argument('--lr', default=2e-5, type=float)
     parser.add_argument('--wd', default=2e-6, type=float, help='Weight decay')
     parser.add_argument('--clip_grad', default=0.0, type=float)
-    parser.add_argument('--epochs', default=1000, type=int)
+    parser.add_argument('--epochs', default=500, type=int)
     parser.add_argument('--start_epoch', default=0, type=int)
     parser.add_argument('--backprop_freq', default=1, type=int)
     parser.add_argument('--eval_freq', default=1, type=int)
